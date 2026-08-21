@@ -1,0 +1,60 @@
+
+[32mAAL123 (AA123) - American Airlines [AAL / US]
+  Origen:  DFW - Dallas Fort Worth International Airport (Dallas-Fort Worth, US)
+  Destino: OGG - Kahului Airport (Kahului, US)
+  Ruta: DFW -> OGG   Internacional: no[0m
+  [32mIBE3421 (IB3421) - Iberia Airlines [IBE / ES]
+  Origen:  MAD - Adolfo Suárez Madrid-Barajas Airport (Madrid, ES)
+  Destino: LHR - Heathrow Airport (London, GB)
+  Ruta: MAD -> LHR   Internacional: si[0m
+  [1m [35m El vuelo es Internacional, de ES a GB[0m[32mDAL47 (DL47) - Delta Air Lines [DAL / US]
+  Origen:  JFK - John F. Kennedy International Airport (New York, US)
+  Destino: LAX - Los Angeles International Airport (Los Angeles, US)
+  Ruta: JFK -> LAX   Internacional: no[0m
+  [33m AAL999: no encontrado[0m[32mAAL123 (AA123) - American Airlines [AAL / US]
+  Origen:  DFW - Dallas Fort Worth International Airport (Dallas-Fort Worth, US)
+  Destino: OGG - Kahului Airport (Kahului, US)
+  Ruta: DFW -> OGG   Internacional: no (cache)[0m
+  
+
+Resumen del lote: 5 consultados | 4 encontrados | 1 no encontrado | 1 desde cache |0 con fallos en la red | 0.12ss
+    Tiempos CA-4: paralelo medido 0.12s | secuencial estimado con las mismas llamadas 0.62s | mejora 5.0x
+    Llamadas reales de ruta (CA-5): 4; registro de aerolíneas: 3
+    Aerolineas en frecuencia: American Airlines "AMERICAN" (AAL) | Iberia Airlines "IBERIA" (IBE) | Delta Air Lines "DELTA" (DAL)
+-----------------------------------------------------
+
+[32mDAL47 (DL47) - Delta Air Lines [DAL / US]
+  Origen:  AMS - Amsterdam Airport Schiphol (Amsterdam, NL)
+  Destino: JFK - John F Kennedy International Airport (New York, US)
+  Ruta: AMS -> JFK   Internacional: si[0m
+  [1m [35m El vuelo es Internacional, de NL a US[0m[32mAAL999 (AA999) - American Airlines [AAL / US]
+  Origen:  CVG - Cincinnati Northern Kentucky International Airport (Cincinnati / Covington, US)
+  Destino: DFW - Dallas Fort Worth International Airport (Dallas-Fort Worth, US)
+  Ruta: CVG -> DFW   Internacional: no[0m
+  [32mAAL123 (AA123) - American Airlines [AAL / US]
+  Origen:  DFW - Dallas Fort Worth International Airport (Dallas-Fort Worth, US)
+  Destino: OGG - Kahului Airport (Kahului, US)
+  Ruta: DFW -> OGG   Internacional: no[0m
+  
+
+Resumen del lote: 3 consultados | 3 encontrados | 0 no encontrado | 0 desde cache |0 con fallos en la red | 0.80ss
+    Tiempos CA-4: paralelo medido 0.80s | secuencial estimado con las mismas llamadas 2.20s | mejora 2.8x
+    Llamadas reales de ruta (CA-5): 3; registro de aerolíneas: 2
+    Aerolineas en frecuencia: Delta Air Lines "DELTA" (DAL) | American Airlines "AMERICAN" (AAL)
+-----------------------------------------------------
+
+[32mDAL47 (DL47) - Delta Air Lines [DAL / US]
+  Origen:  AMS - Amsterdam Airport Schiphol (Amsterdam, NL)
+  Destino: JFK - John F Kennedy International Airport (New York, US)
+  Ruta: AMS -> JFK   Internacional: si[0m
+  [1m [35m El vuelo es Internacional, de NL a US[0m[32mAAL123 (AA123) - American Airlines [AAL / US]
+  Origen:  DFW - Dallas Fort Worth International Airport (Dallas-Fort Worth, US)
+  Destino: OGG - Kahului Airport (Kahului, US)
+  Ruta: DFW -> OGG   Internacional: no[0m
+  
+
+Resumen del lote: 2 consultados | 2 encontrados | 0 no encontrado | 0 desde cache |0 con fallos en la red | 0.78ss
+    Tiempos CA-4: paralelo medido 0.78s | secuencial estimado con las mismas llamadas 1.47s | mejora 1.9x
+    Llamadas reales de ruta (CA-5): 2; registro de aerolíneas: 2
+    Aerolineas en frecuencia: Delta Air Lines "DELTA" (DAL) | American Airlines "AMERICAN" (AAL)
+-----------------------------------------------------

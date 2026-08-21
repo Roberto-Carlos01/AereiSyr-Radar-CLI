@@ -1,0 +1,14 @@
+{
+  "name": "aerosur-radar-cli",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "radar": "tsx src/cli/main.ts",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}

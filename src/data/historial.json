@@ -1,0 +1,143 @@
+[
+  {
+    "type": "flight",
+    "query": "AAL123",
+    "result": {
+      "kind": "found",
+      "value": {
+        "callsign": "AAL123",
+        "callsignIata": "AA123",
+        "airline": {
+          "name": "American Airlines",
+          "icao": "AAL",
+          "iata": "AA",
+          "country": "United States",
+          "countryIso": "US",
+          "callsign": "AMERICAN"
+        },
+        "origin": {
+          "iata": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "municipality": "Dallas-Fort Worth",
+          "countryIso": "US"
+        },
+        "destination": {
+          "iata": "OGG",
+          "name": "Kahului Airport",
+          "municipality": "Kahului",
+          "countryIso": "US"
+        }
+      },
+      "cached": false
+    },
+    "timestamp": "2026-08-21T23:09:02.335Z"
+  },
+  {
+    "type": "flight",
+    "query": "IBE3421",
+    "result": {
+      "kind": "found",
+      "value": {
+        "callsign": "IBE3421",
+        "callsignIata": "IB3421",
+        "airline": {
+          "name": "Iberia Airlines",
+          "icao": "IBE",
+          "iata": "IB",
+          "country": "Spain",
+          "countryIso": "ES",
+          "callsign": "IBERIA"
+        },
+        "origin": {
+          "iata": "MAD",
+          "name": "Adolfo Suárez Madrid-Barajas Airport",
+          "municipality": "Madrid",
+          "countryIso": "ES"
+        },
+        "destination": {
+          "iata": "LHR",
+          "name": "Heathrow Airport",
+          "municipality": "London",
+          "countryIso": "GB"
+        }
+      },
+      "cached": false
+    },
+    "timestamp": "2026-08-21T23:09:02.342Z"
+  },
+  {
+    "type": "flight",
+    "query": "DAL47",
+    "result": {
+      "kind": "found",
+      "value": {
+        "callsign": "DAL47",
+        "callsignIata": "DL47",
+        "airline": {
+          "name": "Delta Air Lines",
+          "icao": "DAL",
+          "iata": "DL",
+          "country": "United States",
+          "countryIso": "US",
+          "callsign": "DELTA"
+        },
+        "origin": {
+          "iata": "JFK",
+          "name": "John F. Kennedy International Airport",
+          "municipality": "New York",
+          "countryIso": "US"
+        },
+        "destination": {
+          "iata": "LAX",
+          "name": "Los Angeles International Airport",
+          "municipality": "Los Angeles",
+          "countryIso": "US"
+        }
+      },
+      "cached": false
+    },
+    "timestamp": "2026-08-21T23:09:02.346Z"
+  },
+  {
+    "type": "flight",
+    "query": "AAL999",
+    "result": {
+      "kind": "not_found",
+      "cached": false
+    },
+    "timestamp": "2026-08-21T23:09:02.450Z"
+  },
+  {
+    "type": "flight",
+    "query": "AAL123",
+    "result": {
+      "kind": "found",
+      "value": {
+        "callsign": "AAL123",
+        "callsignIata": "AA123",
+        "airline": {
+          "name": "American Airlines",
+          "icao": "AAL",
+          "iata": "AA",
+          "country": "United States",
+          "countryIso": "US",
+          "callsign": "AMERICAN"
+        },
+        "origin": {
+          "iata": "DFW",
+          "name": "Dallas Fort Worth International Airport",
+          "municipality": "Dallas-Fort Worth",
+          "countryIso": "US"
+        },
+        "destination": {
+          "iata": "OGG",
+          "name": "Kahului Airport",
+          "municipality": "Kahului",
+          "countryIso": "US"
+        }
+      },
+      "cached": true
+    },
+    "timestamp": "2026-08-21T23:09:02.461Z"
+  }
+]
